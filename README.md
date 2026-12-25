@@ -1,5 +1,9 @@
 # BugLens
 
+[Try the live demo](https://tea-14.github.io/BugLens/) · [Test results](TESTING.md)
+
+The public demo runs in your browser. Try capturing the sample storefront, draw on the screenshot, send it and resolve it in the inbox. Ending the demo clears the reports. Run the full app below for accounts, shared storage and GitHub delivery.
+
 Collect visual bug reports directly on a website. A visitor can capture the visible page, highlight a problem and send a report without an account. The developer gets an annotated image, page path and browser details in a project inbox.
 
 ![Annotated storefront report](examples/feedback-example.png)
