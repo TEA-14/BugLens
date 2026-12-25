@@ -1,0 +1,11 @@
+services:
+  buglens:
+    build: .
+    ports:
+      - "127.0.0.1:4194:8080"
+    volumes:
+      - buglens-data:/data
+    environment:
+      ConnectionStrings__BugLens: "${ConnectionStrings__BugLens:-}"
+volumes:
+  buglens-data:

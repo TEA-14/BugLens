@@ -1,0 +1,1 @@
+{"compilerOptions":{"strict":true,"jsx":"react-jsx","lib":["DOM","ES2022"],"moduleResolution":"bundler","module":"ESNext","target":"ES2022","noEmit":true,"skipLibCheck":true},"include":["dashboard/*.tsx","dashboard/*.ts"]}

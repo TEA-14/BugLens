@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>BugLens · Widget lab</title>
+    <link rel="stylesheet" href="/lab.css" />
+  </head>
+  <body>
+    <header class="lab">
+      <strong
+        ><svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          stroke="#b4a5ff"
+          stroke-width="2.6"
+          fill="none"
+        >
+          <path d="M3 9V3H9 M15 3H21V9 M21 15V21H15 M9 21H3V15" />
+          <circle cx="12" cy="12" r="3" />
+        </svg>
+        BugLens <small>Widget lab</small></strong
+      >
+      <nav>
+        <a href="http://127.0.0.1:4180/">Storefront</a
+        ><a href="http://127.0.0.1:4181/">Analytics</a
+        ><a href="http://127.0.0.1:4182/">Account</a>
+      </nav>
+      <span>● &nbsp; Local preview</span>
+    </header>
+    <div id="site"></div>
+    <script src="/lab.js"></script>
+    <script defer src="http://127.0.0.1:4180/widget.js"></script>
+  </body>
+</html>

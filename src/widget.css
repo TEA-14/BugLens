@@ -1,0 +1,277 @@
+#report,
+#submit button[type="submit"] {
+  color: white;
+  background: #5337d2;
+}
+dialog.review {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(380px, 40%);
+  grid-template-rows: auto minmax(0, 1fr);
+}
+.review header {
+  grid-column: 1/-1;
+}
+.review nav,
+.review footer,
+.review #caption {
+  display: none;
+}
+.review canvas {
+  cursor: default;
+}
+.review main {
+  min-width: 0;
+}
+#submit {
+  padding: 22px;
+  overflow: auto;
+}
+#submit h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+#submit label {
+  font-weight: 600;
+}
+#submit p {
+  color: #b12b36;
+}
+#submit small {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+#submit input:not([type="checkbox"]),
+#submit textarea {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border-radius: 7px;
+  border: 1px solid #aaaec4;
+  margin: 6px 0 15px;
+  font-size: 16px;
+}
+#submit div {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+#diagnostics:not([hidden]) {
+  display: block;
+  margin-top: 12px;
+}
+@media (max-width: 700px) {
+  dialog.review {
+    grid-template-columns: 100%;
+    grid-template-rows: auto 26% 1fr;
+  }
+  #submit {
+    padding: 12px;
+  }
+  footer:has(#report) {
+    flex-wrap: wrap;
+  }
+  footer:has(#report) span {
+    flex-basis: 100%;
+  }
+}
+:host {
+  all: initial;
+  color-scheme: light;
+}
+#caption {
+  text-align: center;
+  padding: 0 8px 9px;
+}
+#label {
+  width: min(95%, 540px);
+  border: 1px solid #9387d8;
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-size: 16px;
+}
+* {
+  box-sizing: border-box;
+  font:
+    500 14px/1.35 "Segoe UI",
+    sans-serif;
+}
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  cursor: pointer;
+  background: white;
+  color: #303748;
+  border: none;
+  border-radius: 9px;
+  padding: 10px 13px;
+  font-weight: 600;
+}
+button:hover {
+  background: #eef0f6;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+button[aria-pressed="true"] {
+  background: #edeaff;
+  color: #5638c7;
+}
+svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+#capture,
+#save {
+  background: #5c40dc;
+  color: white;
+  padding: 14px 19px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+#capture {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  z-index: 2147483646;
+  border-radius: 30px;
+  box-shadow: 0 5px 20px #20114c42;
+}
+#capture span {
+  font-weight: 650;
+}
+#capture:hover,
+#save:hover {
+  background: #442ab6;
+}
+#error {
+  position: fixed;
+  bottom: 85px;
+  right: 22px;
+  max-width: min(320px, 85vw);
+  padding: 16px;
+  color: white;
+  background: #202438;
+  z-index: 2147483647;
+  border-radius: 12px;
+}
+dialog {
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  width: min(96vw, 1480px);
+  max-width: 98vw;
+  height: 94dvh;
+  max-height: 98dvh;
+  margin: auto;
+  box-shadow: 0 20px 90px #0003;
+  color: #1b2334;
+  background: white;
+}
+dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+dialog::backdrop {
+  background: #0c1326bb;
+}
+header,
+nav,
+footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  padding: 10px 18px;
+}
+header b {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+header span,
+footer span {
+  color: #647088;
+  font-size: 13px;
+  flex: 1;
+}
+nav {
+  justify-content: center;
+  border-top: 1px solid #e6e7ef;
+  padding: 9px;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+i {
+  width: 1px;
+  background: #ddd;
+  height: 22px;
+  margin: 0 6px;
+}
+[data-color] {
+  border-radius: 50%;
+  background: var(--ink) !important;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  margin: 4px;
+}
+[data-color][aria-pressed="true"] {
+  outline: 2px solid #24273b;
+  outline-offset: 2px;
+}
+main {
+  min-height: 0;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e6e8ef;
+  padding: 14px;
+  overflow: hidden;
+}
+canvas {
+  max-width: 100%;
+  max-height: 100%;
+  height: auto;
+  width: auto;
+  box-shadow: 0 1px 10px #13234626;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+}
+@media (max-width: 660px) {
+  header,
+  footer {
+    padding: 8px;
+  }
+  nav button {
+    padding: 7px;
+    font-size: 12px;
+  }
+  nav i {
+    display: none;
+  }
+  footer span,
+  header span {
+    font-size: 11px;
+  }
+  main {
+    padding: 4px;
+  }
+  #capture {
+    bottom: 14px;
+    right: 14px;
+  }
+  #save {
+    padding: 12px;
+  }
+}
